@@ -1,13 +1,14 @@
 #,Version,Description,Kind,Options,Alternatives,Directory,Download Method,URL,Branch,Signature/Tag,Strip,Additional Manifest Directories
-golang,1.26.4,Go Programming Language,prebuilt,,go,,https,https://go.dev/dl/go1.26.4.darwin-arm64.tar.gz,,,,
-ohmyposh,,Oh-my-posh Shell Enhancement,golang,,oh-my-posh,src,git,https://github.com/JanDeDobbeleer/oh-my-posh.git,main,,,
+golang,1.27.4,Go Programming Language,prebuilt,,go,,https,https://go.dev/dl/go1.27.4.darwin-arm64.tar.gz,,91a44a2b8a716600ad94a4f143e156116620db8828086a6e3602291be9bd0bb4,,
+# ohmyposh,,Oh-my-posh Shell Enhancement,golang,,oh-my-posh,src,git,https://github.com/JanDeDobbeleer/oh-my-posh.git,main,,,
+lazygit,,Simple Terminal UI for git commands,golang,,,,git,https://github.com/jesseduffield/lazygit.git,master,,
 cmake,,Cmake Build System,configure,--parallel=$CONCURRENT_JOBS;--system-zlib;--system-bzip2;--system-curl;--;-DCMake_BUILD_LTO=ON;-DBUILD_TESTING=OFF;-DCMAKE_BUILD_TYPE=Release;-Wno-author,,,git,https://gitlab.kitware.com/cmake/cmake.git;https://github.com/Kitware/CMake.git,master,,,
 ninja,,Ninja Build System,cmake,-DBUILD_TESTING=OFF,,,git,https://github.com/ninja-build/ninja.git,master,,,
 rust,nightly,Rust Programming Language,prebuilt,--prefix=$INSTALL_PREFIX,install.sh,,https,https://static.rust-lang.org/dist/rust-nightly-aarch64-apple-darwin.tar.xz,,https://static.rust-lang.org/dist/rust-nightly-aarch64-apple-darwin.tar.xz.asc,,
 rust-src,nightly,Rust Programming Language Book Source,prebuilt,--prefix=$INSTALL_PREFIX,install.sh,,https,https://static.rust-lang.org/dist/rust-src-nightly.tar.xz,,https://static.rust-lang.org/dist/rust-src-nightly.tar.xz.asc,,
-zig,0.17.0,zig Programming Language,prebuilt,,ziglang,,https,https://ziglang.org/builds/zig-aarch64-macos-0.17.0-dev.986+f3544a707.tar.xz,,https://ziglang.org/builds/zig-aarch64-macos-0.17.0-dev.986+f3544a707.tar.xz.minisig,,
-jdtls,1.60.0,Eclipse Java Language Server,manifest,,,,https,https://www.eclipse.org/downloads/download.php?file=/jdtls/milestones/1.60.0/jdt-language-server-1.60.0-202606262232.tar.gz,,https://www.eclipse.org/downloads/download.php?file=/jdtls/milestones/1.60.0/jdt-language-server-1.60.0-202606262232.tar.gz.sha256,NO,
-muon,0.7.0,Muon - Meson build system in C,prebuilt,,,,https,https://muon.build/releases/v0.7.0-dev/muon-v0.7.0-dev-universal-macos.zip,,,NO,
+zig,0.17.0,zig Programming Language,prebuilt,,ziglang,,https,https://ziglang.org/download/0.17.0/zig-aarch64-macos-0.17.0.tar.xz,,https://ziglang.org/download/0.17.0/zig-aarch64-macos-0.17.0.tar.xz.minisig,,
+jdtls,,Eclipse Java Language Server,manifest,,,,https,https://download.eclipse.org/jdtls/snapshots/jdt-language-server-latest.tar.gz,,https://download.eclipse.org/jdtls/snapshots/latest.txt,NO,
+muon,0.8.0,Muon - Meson build system in C,prebuilt,,,,https,https://dl.muon.build/v0.8.0-dev/muon-v0.8.0-dev-universal-macos.zip,,,NO,
 pkgconf,,Package Metadata Toolkit,muon,-Dwith-system-libdir=/usr/lib;-Dwith-system-includedir=$MACOS_SDK_PATH/usr/include,,,git,https://github.com/pkgconf/pkgconf.git,main,,,
 brotli,,Brotli Compression Format,cmake,,,,git,https://github.com/google/brotli.git,master,,,
 xz,,XZ Utils,cmake,,,,git,https://github.com/tukaani-project/xz.git,master,,,
@@ -41,7 +42,7 @@ charset-normalizer,,Charset Normalizer,uv
 idna,,Internationalized Domain Names in Applications,uv
 cffi,,FFI to C for Python,uv
 pycparser,,C Parser in Python,uv
-pycurl,,Python Interface To The cURL library,uv
+pycurl,,Python Interface To The cURL library,uv,,binary
 curl-cffi,,libcurl Bindings for Python,uv,,binary
 semantic-version,,Implementing the SemVer scheme,uv
 maturin,,Build Crates,uv
@@ -55,18 +56,18 @@ basedpyright,,Static Type Checking for Python,uv,,binary
 nghttp2,,HTTP/2 Library,cmake,-DENABLE_LIB_ONLY=ON;-DENABLE_DOC=OFF,,,git,https://github.com/nghttp2/nghttp2.git,master,,,
 nghttp3,,HTTP/3 Library,cmake,-DENABLE_LIB_ONLY=ON,,,git,https://github.com/ngtcp2/nghttp3.git,main,,,
 libssh2,,libssh2 SSH Library,cmake,,,,git,https://github.com/libssh2/libssh2.git,master,,,
-rtmpdump,,RTMP streams toolkit,makeonly,SYS=darwin,,,git,https://git.ffmpeg.org/rtmpdump.git,master,,,
+rtmpdump,,RTMP streams toolkit,makeonly,SYS=darwin,,,git,https://github.com/mirror/rtmpdump.git;https://git.ffmpeg.org/rtmpdump.git,master,,,
 libpsl,,Public Suffix List Library,meson,,,,git,https://github.com/rockdaboot/libpsl.git,master,,,
 curl,,Command Line Tool for URL,cmake,-DCURL_USE_OPENSSL=ON;-DCURL_USE_LIBPSL=ON;-DCURL_USE_GSSAPI=ON;-DCURL_LTO=ON;-DUSE_OPENSSL_QUIC=ON;-DUSE_APPLE_IDN=ON;-DCURL_CA_BUNDLE=$OPENSSL_DIR/cert.pem;-DCMAKE_OSX_SYSROOT=$MACOS_SDK_PATH,,,git,https://github.com/curl/curl.git,master,,,
 z3,,Z3 Theorem Prover,cmake,-DZ3_BUILD_PYTHON_BINDINGS=TRUE;-DZ3_INSTALL_PYTHON_BINDINGS=TRUE;-DZ3_BUILD_JAVA_BINDINGS=TRUE;-DZ3_INSTALL_JAVA_BINDINGS=TRUE;-DZ3_BUILD_GO_BINDINGS=ON;-DZ3_INSTALL_GO_BINDINGS=ON,,,git,https://github.com/Z3Prover/z3.git,master,,,
 ffmpeg,,FFMPEG Video and Audio Converter,configure,--enable-gpl;--enable-version3;--enable-nonfree;--enable-libxml2;--enable-openssl,,,git,https://git.ffmpeg.org/ffmpeg.git,master,,,
-helix,,Helix Post Modern Editor,cargo,,,helix-term,git,https://github.com/helix-editor/helix.git,master,,,
+# helix,,Helix Post Modern Editor,cargo,,,helix-term,git,https://github.com/gj1118/helix.git,master,,,
 ripgrep,,ripgrep Recursive Search,cargo,,,,git,https://github.com/BurntSushi/ripgrep.git,master,,,
 bat,,bat - A Cat Clone,cargo,,,,git,https://github.com/sharkdp/bat.git,master,,,
 skim,,skim Fuzzy Finder,cargo,,,,git,https://github.com/skim-rs/skim.git,master,,,
 eza,,eza Modern ls Alternative,cargo,,,,git,https://github.com/eza-community/eza.git,main,,,
-deno,2.9.2,deno JavaScript and TypeScript Runtime,prebuilt,,,,https,https://github.com/denoland/deno/releases/download/v2.9.2/deno-aarch64-apple-darwin.zip,,https://github.com/denoland/deno/releases/download/v2.9.2/deno-aarch64-apple-darwin.zip.sha256sum,NO,
-# zls,,zig Language Server,zig,,,,git,https://github.com/zigtools/zls.git,master,,,
+deno,2.9.8,deno JavaScript and TypeScript Runtime,prebuilt,,,,https,https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip,,https://github.com/denoland/deno/releases/download/v2.9.8/deno-aarch64-apple-darwin.zip.sha256sum,NO,
+zls,0.17.x,zig Language Server,zig,,,,git,https://github.com/zigtools/zls.git,master,0.17.x,,
 mutagen,,Audio Tags Toolkit,uv
 yt-dlp-ejs,,External JavaScript for yt-dlp,uv,,binary
 markdown-it-py,,Markdown It for Python,uv
@@ -77,7 +78,9 @@ poetry-core,,Poetry Build Backend,uv
 py_rich,,Rich Text for Python,uv
 secretstorage,,Bindings for FreeDesktop.org Secret Service API,uv
 yt-dlp,,yt-dlp Audio and Video Downloader,uv,,,,,,,,,
-bgutil,,bgutil POO Token Provider,cargo,,,,git,https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs.git,master,,,
+# bgutil-rs,,bgutil PO Token Provider,cargo,,,,git,https://github.com/jim60105/bgutil-ytdlp-pot-provider-rs.git,master,,,
+# bgutil,2.0.2,BgUtils POT Provider,npm,,,server,git,https://github.com/Brainicism/bgutil-ytdlp-pot-provider.git,master,2.0.2,,
+# bgutil-ytdlp-pot-provider,,BgUtils POT Provider Python plugin,uv
 typescript-language-server,,TypeScript & JavaScript Language Server,npm,,,,git,https://github.com/typescript-language-server/typescript-language-server.git,master,,,
 bash-language-server,,A language server for Bash,npm,,,,git,https://github.com/bash-lsp/bash-language-server.git,main,,,
 superhtml,,HTML LSP Language Library,zig,,,,git,https://github.com/kristoff-it/superhtml.git,main,,,
